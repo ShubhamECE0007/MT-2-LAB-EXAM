@@ -3,7 +3,7 @@ import express from "express";
 const app = express();
 const PORT = 5000;
 
-// print method and url of every request
+print method and url of every request
 app.use((req, res, next) => {
   console.log(`${req.method} ${req.url}`);
   next();
