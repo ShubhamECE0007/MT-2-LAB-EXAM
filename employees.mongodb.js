@@ -1,5 +1,5 @@
 use("companyDB");
-
+.
 // Setup (old data is cleared so the file can be run again)
 db.employees.deleteMany({});
 db.employees.insertMany([
